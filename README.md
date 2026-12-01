@@ -1,7 +1,7 @@
 # **2D PHYSICS ENGINE**  
 *This project is still ongoing.*    
 
-So far, I learned:
+So far, I learned the basics of:
 - C++
 - Object-Oriented Programming (OOP)
 - Separating Axis Theorem (SAT)
